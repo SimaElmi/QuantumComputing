@@ -112,7 +112,7 @@ namespace QuantumLogic{
     if (m1 == One) { X(q2); }
     if (m0 == One) { Z(q2); }
 
-    // Measure Bob in Z (just to output something)
+    // Measure Bob in Z 
     let bobZ = M(q2);
 
     ResetAll([q0, q1, q2]);
