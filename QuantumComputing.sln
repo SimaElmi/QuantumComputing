@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuantumComputing", "QuantumComputing\QuantumComputing.csproj", "{BF7F76FE-A685-4221-9EE4-CD2BA75D9872}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuantumLogic", "QuantumLogic\QuantumLogic.csproj", "{939C3DFF-83D1-4EF3-B92A-6C8B84A1B382}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BF7F76FE-A685-4221-9EE4-CD2BA75D9872}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF7F76FE-A685-4221-9EE4-CD2BA75D9872}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF7F76FE-A685-4221-9EE4-CD2BA75D9872}.Debug|x64.ActiveCfg = Debug|x64
+		{BF7F76FE-A685-4221-9EE4-CD2BA75D9872}.Debug|x64.Build.0 = Debug|x64
+		{BF7F76FE-A685-4221-9EE4-CD2BA75D9872}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF7F76FE-A685-4221-9EE4-CD2BA75D9872}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF7F76FE-A685-4221-9EE4-CD2BA75D9872}.Release|x64.ActiveCfg = Release|x64
+		{BF7F76FE-A685-4221-9EE4-CD2BA75D9872}.Release|x64.Build.0 = Release|x64
+		{939C3DFF-83D1-4EF3-B92A-6C8B84A1B382}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{939C3DFF-83D1-4EF3-B92A-6C8B84A1B382}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{939C3DFF-83D1-4EF3-B92A-6C8B84A1B382}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{939C3DFF-83D1-4EF3-B92A-6C8B84A1B382}.Debug|x64.Build.0 = Debug|Any CPU
+		{939C3DFF-83D1-4EF3-B92A-6C8B84A1B382}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{939C3DFF-83D1-4EF3-B92A-6C8B84A1B382}.Release|Any CPU.Build.0 = Release|Any CPU
+		{939C3DFF-83D1-4EF3-B92A-6C8B84A1B382}.Release|x64.ActiveCfg = Release|Any CPU
+		{939C3DFF-83D1-4EF3-B92A-6C8B84A1B382}.Release|x64.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F90A5D73-A320-460C-8569-564F05B9B042}
+	EndGlobalSection
+EndGlobal
