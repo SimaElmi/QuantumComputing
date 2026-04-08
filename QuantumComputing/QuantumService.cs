@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 using Microsoft.Quantum.Simulation.Core;
 using Microsoft.Quantum.Simulation.Simulators;
 using HelixToolkit.Wpf;
-//sing QuantumLogic;
+
 
 
 namespace QuantumComputing.Services
